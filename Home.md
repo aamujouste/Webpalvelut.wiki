@@ -25,6 +25,9 @@ DNS-palvelin 2 | 10.66.0.3
 konenimi (host) | webdeb
 verkko (network) | spatial.intra
 pääkäyttäjän salasana | Q2werty
-ensimmäinen käyttäjä | mikav
+ensimmäinen käyttäjä | user
 ensimmäisen käyttäjän salasana | Q2werty
 
+Koneen palveluihin lisättiin **SSH**-palvelin. Muutoin asennus tehtiin oletusasetuksin.
+
+Koneen asennuksen jälkeen lisättiin ensimmäinen käyttäjä sudoers-ryhmään.
