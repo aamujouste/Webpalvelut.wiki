@@ -8,7 +8,7 @@ Palvelin luodaan **HyperV**-virtuaalikoneelle, jonka käyttöjärjestelmänä on
 
 Virtuaalikoneen asetusten yhteenveto:
 
-´´´shell
+```shell
 Name: DebianNginx
 Generation: Generation 2
 Memory: 4096 MB
