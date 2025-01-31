@@ -13,7 +13,7 @@ Name: DebianNginx
 Generation: Generation 2
 Memory: 4096 MB
 Network: NatSwitch
-Hard Disk: D:\Hyper-V\DebianNginx.vhdx (VHDX, dynamically expanding)
+Hard Disk: D:\Hyper-V\DebianNginx\DebianNginx\Virtual Hard Disks\DebianNginx.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed from M:\lnx\Debian\debian-12.9.0-amd64-netinst.iso
 ```
 Koneelle määriteltiin kiinteä IP-osoite 192.168.222.70/24. Muut asetukset ilmenevät seuraavasta taulukosta:
