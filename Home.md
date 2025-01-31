@@ -32,6 +32,9 @@ Koneen palveluihin lisättiin **SSH**-palvelin. Muutoin asennus tehtiin oletusas
 
 Koneen asennuksen jälkeen lisättiin ensimmäinen käyttäjä sudoers-ryhmään:
 
-
+```shell
+su -
+adduser user sudo
+```
 
 Lisäyksen voi tehdä Debian 12 versiossa useilla eri tavoilla ks. https://itslinuxguide.com/add-users-sudoers-file-debian/
