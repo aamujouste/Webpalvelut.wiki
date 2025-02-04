@@ -8,7 +8,7 @@ FTP-palvelimen käyttöoikeuksien määrittely helpottuu, kun ne annetaan ryhmä
 
 Seuraavaksi luodaan käyttäjätunnus ja liitetään se tähän ryhmään. Tyypillisesti käyttäjä ainoastaan siirtää tiedostoja omalta työasemaltaan palvelimelle, jolloin hänelle luodaan tunnus, jolla ei voi kirjautua suoraan palvelimelle:
 
-`useradd -m -G contencreators -s /usr/sbin/nologin creator1`. Seuraavaksi määritellään salasana ko. käyttäjälle komennolla `passwd creator1` ja annetaan salasanksi Q2werty. 
+`useradd -m -G contentcreators -s /usr/sbin/nologin creator1`. Seuraavaksi määritellään salasana ko. käyttäjälle komennolla `passwd creator1` ja annetaan salasanksi Q2werty. 
 
 Seuraavaksi muokataan asetustiedostoa komennolla `nano /etc/ssh/sshd_config`- Tiedostoon tehdään seuraavat lisäykset:
 
