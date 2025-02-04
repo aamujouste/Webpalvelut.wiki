@@ -59,7 +59,7 @@ Sivujen päivittämistä ja tiedostojen siirtoa helpottamaan asennettiin **Webmi
 ```shell
 apt install curl
 curl -o webmin-setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/webmin-setup-repos.sh 
-sh webmin-setup-repos.sh (valitse y, kun asennus kysyy "Setup Webmin releases repository? (y/N))
+sh webmin-setup-repos.sh (valitse y, kun asennus kysyy "Setup Webmin releases repository? (y/N)")
 apt-get install --install-recommends webmin usermin
 systemctl enable webmin
 ```
