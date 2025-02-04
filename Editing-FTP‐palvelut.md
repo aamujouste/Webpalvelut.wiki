@@ -1,7 +1,7 @@
 # Ylläpitäjän tiedostojen siirto
 Ylläpitäjä ei yleensä ole IT-ammattilainen, jolloin Webmin saattaa olla liian monimutkainen sovellus. Sivujen siirtoa varten asennettiin SFTP-palvelin.
 
-Suijattu FTP-siirto (File Transfer Protocol) SFTP edellyttää SSH-palvelun asentamista. Se on asennettu koneeseen perusasennuksen yhteydessä. Jos asennus puuttuu, katso hhtp://linuxtechi.com/setup-sftp-server-on-debian/ . Asennuksen voi varmistaa komennolla `systemctl status sshd`.
+Suojattu FTP-siirto (File Transfer Protocol) SFTP edellyttää SSH-palvelun asentamista. Se on asennettu koneeseen perusasennuksen yhteydessä. Jos asennus puuttuu, katso http://linuxtechi.com/setup-sftp-server-on-debian/. Asennuksen voi varmistaa komennolla `systemctl status sshd`.
 
 # FTP-ryhmä ja käyttäjätunnus
 FTP-palvelimen käyttöoikeuksien määrittely helpottuu, kun ne annetaan ryhmälle. Ryhmän voi luoda esim. seuraavasti: `groupadd contentcreators`.
