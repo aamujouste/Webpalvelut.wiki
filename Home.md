@@ -62,6 +62,6 @@ curl -o webmin-setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/ma
 sh webmin-setup-repos.sh (valitse y, kun asennus kysyy "Setup Webmin releases repository? (y/N))
 apt-get install --install-recommends webmin usermin
 systemctl enable webmin
-´´´
+```
 
 Webmin-palveluun päästään todellisen koneen selaimella osoitteessa `http://192.168.222.70:10000`. Palveluun voi kirjautua pääkäyttötunnuksella `root`. Työkalun avulla voidaan suorittaa palvelimen pääkäyttöön liittyvät tehtävät graafisesta käyttöliittymästä käsin. Web-sivujen päivitykseen voidaan käyttää ohjelman `Tools`-ryhmästä löytyvää `File Manager`-työkalulla. NGINX-palvelimen sivut sijaitsevat hakemistossa `var/www/html`. Alkuperäisen `index.nginx-debian.html`-tiedoston voi nimetä uudelleen esim. `old.index.nginx-debian.html`, jolloin sitä ei enää käsitellä aloitussivuna. Tämän jälkeen kasioon tuodaan uusi aloitussivu `index.html` ja kansio assets, jossa on mm. sivuston kuvat.
