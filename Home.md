@@ -34,7 +34,7 @@ Koneen asennuksen jälkeen lisättiin ensimmäinen käyttäjä sudoers-ryhmään
 
 ```shell
 su -
-adduser user sudo
+adduser user
 ```
 Lisäyksen voi tehdä Debian 12 versiossa useilla eri tavoilla ks. https://itslinuxguide.com/add-users-sudoers-file-debian/
 
