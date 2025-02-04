@@ -16,22 +16,23 @@ Seuraavaksi muokataan asetustiedostoa komennolla `nano /etc/ssh/sshd_config`- Ti
 # Add group contentcreators to settings
 Match Group contentcreators
 
-# Restrict commands to stp only
-ForceCommand in# Allow client to pass locale environment variables
+# Restrict commands to SFTP only
+ForceCommand internal-sftp
+
+# Allow client to pass locale environment variables
 AcceptEnv LANG LC_*
 
-# override default of no subsystems
-#Subsystem      sftp    /usr/lib/openssh/sftp-server
+# Override default of no subsystems
 Subsystem stfp internal-sftp
+# Subsystem      sftp    /usr/lib/openssh/sftp-server
+
 # Example of overriding settings on a per-user basis
 #Match User anoncvs
 #       X11Forwarding no
 #       AllowTcpForwarding no
 #       PermitTTY no
 #       ForceCommand cvs server
+
 # Add group contentcreators to settings
 Match Group contentcreators
-
-# Restrict commands to stp only
-ForceCommand internal-sftp
 ```
