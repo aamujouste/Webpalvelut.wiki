@@ -31,3 +31,6 @@ Subsystem sftp internal-sftp
 # Add group contentcreators to settings
 Match Group contentcreators
 ```
+
+WinSCP:ssä on bugi, joka saattaa estää tilin käyttämisen. Silloin muutetaan käyttäjän asetuksia seuraavasti:
+![image](https://github.com/user-attachments/assets/7d6a93c1-9215-4f9d-a4cb-a395389f5fc7)
