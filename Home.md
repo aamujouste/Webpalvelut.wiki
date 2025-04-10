@@ -38,7 +38,7 @@ adduser user
 ```
 Lisäyksen voi tehdä Debian 12 versiossa useilla eri tavoilla ks. https://itslinuxguide.com/add-users-sudoers-file-debian/
 
-### Nginx-palvelun asennus
+### NGINX-palvelun asennus
 Web-palvelu asennetaan seuraavia komentoja käyttämällä:
 ```shell
 apt update
