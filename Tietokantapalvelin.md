@@ -12,3 +12,7 @@ Kun `.conf`-tiedostoja on muokattu, palvelin on käynnistettävä uudelleen Webm
 
 # Hallintatyökalujen asentaminen
 Windows-työasemaan asennetaan **PG Admin 4** -ohjelma osoitteesta [Pg Admin org:n sivuilta](https://www.pgadmin.org/download/pgadmin-4-windows/). Jos koneessa on ennestään hallintojärjestelmä, kannattaa se poistaa kokonaisuudessaan ennen uuden version asentamista. Tietokantojen suunnittelua varten asennetaan **SQL Power Architect** -sovellus [Besto of BI:n sivuilta](https://bestofbi.com/products/sql-power-architect-data-modeling/). Koska itse palvelin on asennettu Debian-alustalle, tarvitaan Windows-ajurit. **Java Database Connector (JDBC)** ajurit mahdollistavat SQL Power Architect -sovelluksen ja **DBeaver** -monitietokantasovelluksen käyttämisen Ajurit ladataan [Postgresql.org:n sivuilta](https://jdbc.postgresql.org/download/).
+
+## PG Admin
+PG Admin on ilmainen hallintatyökalu PostgreSQL-tietokantapalvelinten hallintaan. Sovelluksessa on runsaasti virheitä ja siitä syystä sitä kannattaa päivittää aina, kun ohjelma ilmoittaa uudesta päivityksestä. Tietokantayhteyden määrittely näyttää seuraavalta:
+![image](https://github.com/user-attachments/assets/c6d834c2-1a3d-4d38-beaa-bb0b6410f7a6)
