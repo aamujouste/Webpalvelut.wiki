@@ -17,3 +17,5 @@ Windows-työasemaan asennetaan **PG Admin 4** -ohjelma osoitteesta [Pg Admin org
 PG Admin on ilmainen hallintatyökalu PostgreSQL-tietokantapalvelinten hallintaan. Sovelluksessa on runsaasti virheitä ja siitä syystä sitä kannattaa päivittää aina, kun ohjelma ilmoittaa uudesta päivityksestä. Tietokantayhteyden määrittely näyttää seuraavalta:
 
 ![image](https://github.com/user-attachments/assets/c6d834c2-1a3d-4d38-beaa-bb0b6410f7a6)
+
+Hallintaohjelma piilottaa hakemistopuun oletuksena. Sitä tarvitaan kuitenkin kyselyissä tietokantaobjektien tuomisessa kyselyikkunaan. Sen saa näkyviin muuttamalla asetuksia: ´File --> Preferences --> Miscellaneous --> User Interfaces´
