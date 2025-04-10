@@ -19,3 +19,8 @@ PG Admin on ilmainen hallintatyökalu PostgreSQL-tietokantapalvelinten hallintaa
 ![image](https://github.com/user-attachments/assets/c6d834c2-1a3d-4d38-beaa-bb0b6410f7a6)
 
 Hallintaohjelma piilottaa hakemistopuun oletuksena. Sitä tarvitaan kuitenkin kyselyissä tietokantaobjektien tuomisessa kyselyikkunaan. Sen saa näkyviin muuttamalla asetuksia: `File --> Preferences --> Miscellaneous --> User Interfaces --> Layout --> Classic`. 
+
+## SQL Power Achitect
+Sovellukseen on alussa lisättävä JDBC-ajurit. Ajurit lisätään `.jar`-tiedostoina. Lisäys tapahtuu valikkoriviltä: `Connections --> Database Connection Manager --> JDBC Drivers`. Ajureiden lisäyksen jälkeen luodaan yhteys tietokantapalvelimeen Connection Manager -työkalulla. 
+
+![image](https://github.com/user-attachments/assets/1241a96a-14c9-42c4-9712-059d4d35ec6a)
