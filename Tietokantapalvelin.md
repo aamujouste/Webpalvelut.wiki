@@ -29,3 +29,5 @@ Sovellukseen on alussa lisättävä JDBC-ajurit. Ajurit lisätään `.jar`-tiedo
 Yhteys teitokantaan luodaan painikevalikon "töpseli" -painikkeen avulla. Tietokannan tyypiksi valitaan PostgreSQL ja annetaan tietokannan yhteystiedot.
 
 ![image](https://github.com/user-attachments/assets/40fc6aa5-8b66-4655-939f-44445b2069ef)
+
+Valitsemalla `Show all databases`-ruudun yhteys näyttää palvelimen kaikki tietokannat. Yhteyden toiminta varmistetaan `Test Connection`-painikkeella.
