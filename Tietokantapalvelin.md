@@ -70,7 +70,7 @@ Käyttöoikeudet kannattaa ensisijaisesti määritellä käyttäjäryhmille (roo
 Jos käyttäjä on jo luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmin-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (Properties) hiiren 2-painikkeella. Ryhmäjäsenyydet ovat muokattavissa **Membership**-välilehdessä. 
 
 ### Harjoitus
-Laiterekisteriä käyttävät sekö orgabusaation tietotekniset palvelut, johto ja taloushallinto. Luo ryhmät näitä osastoja varten. Tarvittavat käyttöoikeudet ilmenevät seuraavasta taulukosta:
+Laiterekisteriä käyttävät sekä organisaation tietotekniset palvelut, johto ja taloushallinto. Luo ryhmät näitä osastoja varten. Tarvittavat käyttöoikeudet ilmenevät seuraavasta taulukosta:
 
 | Rooli | Kohde | Oikeudet |
 |---|---|---|
