@@ -60,3 +60,5 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 `GRANT` | Myöntää oikeuksia
 `REFERENCES` | Määritellä relaatioviittauksia
 `TRIGGER` | Käyttää liipaisimia
+
+> 💡 Termi `TRUNCATE` voi virheilmoituksissa tarkoittaa myös sitä, että syötetty tieto ei mahdu sille varattuun tilaan taulussa. Truncat --> katkaista.
