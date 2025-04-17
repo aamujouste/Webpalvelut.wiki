@@ -80,7 +80,7 @@ Taloushallinto | Laite-taulu | R
 Liisa Lipevä | Kaikki taulut | RD
 
 Oikeuslyhenteet:
-* R Read
-* W Write
-* M Modify
-* D Delete
+* **R Read**
+* **W Write**
+* **M Modify**
+* **D Delete**
