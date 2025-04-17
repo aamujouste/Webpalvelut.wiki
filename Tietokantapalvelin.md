@@ -31,3 +31,21 @@ Yhteys teitokantaan luodaan painikevalikon "töpseli" -painikkeen avulla. Tietok
 ![image](https://github.com/user-attachments/assets/40fc6aa5-8b66-4655-939f-44445b2069ef)
 
 Valitsemalla `Show all databases`-ruudun yhteys näyttää palvelimen kaikki tietokannat. Yhteyden toiminta varmistetaan `Test Connection`-painikkeella.
+
+## Käyttöoikeudet
+Tietokantoihin liittyviä käyttöoikeuksia voidaan määritellä sekä komentopohjaisesti että PG Admin ja DBeaver -sovelluksien graafisista käyttöliittymistä. PostgreSQL:n käyttäjähallinta on erittäin pelkistetty. Käyttäjästä ja käyttäjäryhmästä käytetään termiä rooli (role). Jos roolin avulla voi kirjautua, kyseessä on käyttäjätunnus (user, login). Jos roolilla ei ole kirjautumisominaisuutta se on ryhmä.
+
+![image](https://github.com/user-attachments/assets/659aba01-5954-41b6-9334-6a29b14cd23a)
+
+Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri tietokantaobjekteihin. Oikeudet ilmenevät seuraavasta taulukosta:
+| Nimitys | Oikeus |
+|---|---|
+´SELECT´ | Lukea tiedot
+´INSERT´ | Lisätä tietoja
+´UPDATE´ | Muokata tietoja
+´DELETE´ | Poistaa tietoja
+´TRUNCATE´ | Poistaa kaikki tiedot
+´CREATE´ | Luoda tietokantaobjekteja
+´GRANT´ | Myöntää oikeuksia
+´REFERENCES´ | Määritellä relaatioviittauksia
+´TRIGGER´ | Käyttää liipaisimia
