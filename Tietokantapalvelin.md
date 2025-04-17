@@ -33,6 +33,7 @@ Java Database Connector (JDBC) | https://jdbc.postgresql.org/download/
 .net (npgsql) | https://github.com/npgsql/npgsql/releases
 Open Database Connector (ODBC) | https://www.postgresql.org/ftp/odbc/releases/
 
+
 # DBeaver
 Yhteys tietokantaan luodaan painikevalikon "töpseli" -painikkeen avulla. Tietokannan tyypiksi valitaan PostgreSQL ja annetaan tietokannan yhteystiedot.
 
