@@ -67,4 +67,4 @@ Käyttöoikeudet kannattaa ensisijaisesti määritellä käyttäjäryhmille (roo
 
 ![image](https://github.com/user-attachments/assets/052e5fa6-2839-4aa0-a5e0-2ebdcc708e82)
 
-Jos käyttäjä on jo luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmin-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (Properties) hiiren 2-painikkeella. 
+Jos käyttäjä on jo luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmin-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (Properties) hiiren 2-painikkeella. Ryhmäjäsenyydet ovat muokattavissa **Membership**-välilehdessä.
