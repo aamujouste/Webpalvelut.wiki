@@ -67,4 +67,20 @@ Käyttöoikeudet kannattaa ensisijaisesti määritellä käyttäjäryhmille (roo
 
 ![image](https://github.com/user-attachments/assets/052e5fa6-2839-4aa0-a5e0-2ebdcc708e82)
 
-Jos käyttäjä on jo luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmin-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (Properties) hiiren 2-painikkeella. Ryhmäjäsenyydet ovat muokattavissa **Membership**-välilehdessä.
+Jos käyttäjä on jo luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmin-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (Properties) hiiren 2-painikkeella. Ryhmäjäsenyydet ovat muokattavissa **Membership**-välilehdessä. 
+
+### Harjoitus
+Laiterekisteriä käyttävät sekö orgabusaation tietotekniset palvelut, johto ja taloushallinto. Luo ryhmät näitä osastoja varten. Tarvittavat käyttöoikeudet ilmenevät seuraavasta taulukosta:
+
+| Rooli | Kohde | Oikeudet |
+|---|---|---|
+Tietotekniset palvelut | Kaikki taulut | RWM
+Johto | Kaikki taulut | R
+Taloushallinto | Laite-taulu | R
+Liisa Lipevä | Kaikki taulut | RD
+
+Oikeuslyhenteet:
+* R Read
+* W Write
+* M Modify
+* D Delete
