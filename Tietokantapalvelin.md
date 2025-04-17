@@ -41,6 +41,7 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 | Nimitys | Oikeus |
 |---|---|
 `SELECT` | Lukea tiedot
+`USAGE` | Proseduurien ja funktioiden suoritus
 `INSERT` | Lisätä tietoja
 `UPDATE` | Muokata tietoja
 `DELETE` | Poistaa tietoja
