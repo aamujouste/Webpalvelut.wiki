@@ -63,4 +63,4 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 
 > 💡 Termi `TRUNCATE` voi virheilmoituksissa tarkoittaa myös sitä, että syötetty tieto ei mahdu sille varattuun tilaan taulussa. Truncat --> katkaista.
 
-Käyttöoikeudet kannattaa ensisijaisesti määritellä käyttäjäryhmille (rooleille, joilla ei ole Can Login -oikeutta) ja liittää sitten yksittäiset käyttäjät näihin ryhmiin.
+Käyttöoikeudet kannattaa ensisijaisesti määritellä käyttäjäryhmille (rooleille, joilla ei ole Can Login -oikeutta) ja liittää sitten yksittäiset käyttäjät näihin ryhmiin. DBeaver ei kuitenkaan tarjoa mahdollisuutta käyttäjien ryhmään lisäämiseen, vaan se on tehtävä PGAdmin-sovelluksessa.
