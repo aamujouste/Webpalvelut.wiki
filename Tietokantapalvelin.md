@@ -33,7 +33,6 @@ Java Database Connector (JDBC) | https://jdbc.postgresql.org/download/
 .net (npgsql) | https://github.com/npgsql/npgsql/releases
 Open Database Connector (ODBC) | https://www.postgresql.org/ftp/odbc/releases/
 
-
 # DBeaver
 Yhteys tietokantaan luodaan painikevalikon "töpseli" -painikkeen avulla. Tietokannan tyypiksi valitaan PostgreSQL ja annetaan tietokannan yhteystiedot.
 
@@ -45,6 +44,8 @@ Valitsemalla `Show all databases`-ruudun yhteys näyttää palvelimen kaikki tie
 Tietokantoihin liittyviä käyttöoikeuksia voidaan määritellä sekä komentopohjaisesti että PG Admin ja DBeaver -sovelluksien graafisista käyttöliittymistä. PostgreSQL:n käyttäjähallinta on erittäin pelkistetty. Käyttäjästä ja käyttäjäryhmästä käytetään termiä rooli (role). Jos roolin avulla voi kirjautua, kyseessä on käyttäjätunnus (user, login). Jos roolilla ei ole kirjautumisominaisuutta se on ryhmä.
 
 ![image](https://github.com/user-attachments/assets/c8333c3d-4619-4e2a-b027-852e5fee3a00)
+
+Kuvan yläosassa olevat oikeudet mahdollistavat pääkäyttöoikeuksien antamisen (Super User). Create Role -oikeuden omaava käyttäjä voi tehdä uusia käyttäjätunnuksia ja ryhmiä. Create Database -oikeuden omaava käyttäjä voi luoda itse omia tietokantoja palvelimella. Tietokannan luoja on ns. `OWNER`, jolla on tietokannan täydet oikeudet.
 
 Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri tietokantaobjekteihin. Oikeudet ilmenevät seuraavasta taulukosta:
 | Nimitys | Oikeus |
