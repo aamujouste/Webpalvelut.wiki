@@ -40,7 +40,7 @@ Tietokantoihin liittyviä käyttöoikeuksia voidaan määritellä sekä komentop
 Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri tietokantaobjekteihin. Oikeudet ilmenevät seuraavasta taulukosta:
 | Nimitys | Oikeus |
 |---|---|
-´SELECT´ | Lukea tiedot
+`SELECT` | Lukea tiedot
 ´INSERT´ | Lisätä tietoja
 ´UPDATE´ | Muokata tietoja
 ´DELETE´ | Poistaa tietoja
