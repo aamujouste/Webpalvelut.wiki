@@ -41,11 +41,11 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 | Nimitys | Oikeus |
 |---|---|
 `SELECT` | Lukea tiedot
-´INSERT´ | Lisätä tietoja
-´UPDATE´ | Muokata tietoja
-´DELETE´ | Poistaa tietoja
-´TRUNCATE´ | Poistaa kaikki tiedot
-´CREATE´ | Luoda tietokantaobjekteja
-´GRANT´ | Myöntää oikeuksia
-´REFERENCES´ | Määritellä relaatioviittauksia
-´TRIGGER´ | Käyttää liipaisimia
+`INSERT` | Lisätä tietoja
+`UPDATE` | Muokata tietoja
+`DELETE` | Poistaa tietoja
+`TRUNCATE` | Poistaa kaikki tiedot
+`CREATE` | Luoda tietokantaobjekteja
+`GRANT` | Myöntää oikeuksia
+`REFERENCES` | Määritellä relaatioviittauksia
+`TRIGGER` | Käyttää liipaisimia
