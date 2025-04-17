@@ -35,7 +35,7 @@ Valitsemalla `Show all databases`-ruudun yhteys näyttää palvelimen kaikki tie
 ## Käyttöoikeudet
 Tietokantoihin liittyviä käyttöoikeuksia voidaan määritellä sekä komentopohjaisesti että PG Admin ja DBeaver -sovelluksien graafisista käyttöliittymistä. PostgreSQL:n käyttäjähallinta on erittäin pelkistetty. Käyttäjästä ja käyttäjäryhmästä käytetään termiä rooli (role). Jos roolin avulla voi kirjautua, kyseessä on käyttäjätunnus (user, login). Jos roolilla ei ole kirjautumisominaisuutta se on ryhmä.
 
-![image](https://github.com/user-attachments/assets/659aba01-5954-41b6-9334-6a29b14cd23a)
+![image](https://github.com/user-attachments/assets/c8333c3d-4619-4e2a-b027-852e5fee3a00)
 
 Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri tietokantaobjekteihin. Oikeudet ilmenevät seuraavasta taulukosta:
 | Nimitys | Oikeus |
