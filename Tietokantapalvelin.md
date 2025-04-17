@@ -85,4 +85,14 @@ Oikeuslyhenteet:
 * **M** (Modify) **muokkausoikeus**
 * **D** (Delete) **poisto-oikeus**
 
-Joissakin yhteyksissä käytetään myös lyhennettä **CRUB**, jossa **C** on **Create** (luonti), **R** on **Read** (luku), **U** on **Update** (päivitys/muokkaus) ja **D** on **Delete** (poista)
+Joissakin yhteyksissä käytetään myös lyhennettä **CRUB**, jossa **C** on **Create** (luonti), **R** on **Read** (luku), **U** on **Update** (päivitys/muokkaus) ja **D** on **Delete** (poista).
+
+Luo seuraavat käyttäjät:
+| Käyttäjä | Ryhmät joihin kuuluu |
+|---|---|
+Jakke Jäynä | Tietotekniset palvelut
+Calle Keckelberg | Tietotekniset palvelut, Johto
+Harri Herkkäsuo | Johto
+Assi Kalma | Taloushallinto, Johto
+Tuittu Kiukkunen | Taloushallinto
+Liisa Lipevä | Osastosihteerit, Tietohallinto
