@@ -45,7 +45,7 @@ Tietokantoihin liittyviä käyttöoikeuksia voidaan määritellä sekä komentop
 
 ![image](https://github.com/user-attachments/assets/c8333c3d-4619-4e2a-b027-852e5fee3a00)
 
-Kuvan yläosassa olevat oikeudet mahdollistavat pääkäyttöoikeuksien antamisen (Super User). Create Role -oikeuden omaava käyttäjä voi tehdä uusia käyttäjätunnuksia ja ryhmiä. Create Database -oikeuden omaava käyttäjä voi luoda itse omia tietokantoja palvelimella. Tietokannan luoja on ns. `OWNER`, jolla on tietokantaan täydet oikeudet. Replication -oikeuden omaava käyttäjä voi tehdä tietokannasta kopioita toiselle tietokantapalvelimelle. Yleensä tämä oikeus antaa myös tehdä varmuuskopioita tietokannasta. 
+Kuvan yläosassa olevat oikeudet mahdollistavat pääkäyttöoikeuksien antamisen (Super User). Create Role -oikeuden omaava käyttäjä voi tehdä uusia käyttäjätunnuksia ja ryhmiä. Create Database -oikeuden omaava käyttäjä voi luoda itse omia tietokantoja palvelimella. Tietokannan luoja on ns. `OWNER`, jolla on tietokantaan täydet oikeudet. Replication -oikeuden omaava käyttäjä voi tehdä tietokannasta kopioita toiselle tietokantapalvelimelle. Yleensä tämä oikeus antaa myös tehdä varmuuskopioita tietokannasta. Bypass RLS -oikeus mahdollistaa rivikohtaisten (Row Level Security) käyttöoikeusasetusten ohittamisen.
 
 Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri tietokantaobjekteihin. Oikeudet ilmenevät seuraavasta taulukosta:
 | Nimitys | Oikeus |
