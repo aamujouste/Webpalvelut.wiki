@@ -80,7 +80,9 @@ Taloushallinto | Laite-taulu | R
 Liisa Lipevä | Kaikki taulut | RD
 
 Oikeuslyhenteet:
-* **R Read**
-* **W Write**
-* **M Modify**
-* **D Delete**
+* **R** (Read) **lukuoikeus**
+* **W** (Write) **tallennusoikeus**
+* **M** (Modify) **muokkausoikeus**
+* **D** (Delete) **poisto-oikeus**
+
+Joissakin yhteyksissä käytetään myös lyhennettä CRUB, jossa C on Create (luonti), R Read (luku), U Update (päivitys/muokkaus) ja D Delete (poista)
