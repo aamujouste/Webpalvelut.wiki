@@ -62,3 +62,5 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 `TRIGGER` | Käyttää liipaisimia
 
 > 💡 Termi `TRUNCATE` voi virheilmoituksissa tarkoittaa myös sitä, että syötetty tieto ei mahdu sille varattuun tilaan taulussa. Truncat --> katkaista.
+
+Käyttöoikeudet kannattaa ensisijaisesti määritellä käyttäjäryhmille (rooleille, joilla ei ole Can Login -oikeutta) ja liittää sitten yksittäiset käyttäjät näihin ryhmiin.
